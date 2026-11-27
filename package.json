@@ -1,0 +1,10 @@
+{
+  "name": "kashk-mini-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram Mini App subscription check starter for Kashk BOT",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2" },
+  "engines": { "node": ">=18" }
+}
